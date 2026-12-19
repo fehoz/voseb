@@ -25,7 +25,7 @@ No runtime dependencies. Tested with Python 3.10+.
 ## Usage
 
 ```sh
-python -m voseb input.http
+python3 src/main.py input.http
 ```
 
 Or from code:
